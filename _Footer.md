@@ -1,2 +1,1 @@
-***
-                                                      Powered by Meng.NET!
+ 
