@@ -1,4 +1,4 @@
-![MyDAL logo](http://images.cnblogs.com/cnblogs_com/Meng-NET/1310410/o_MyDAL.png)
+![MyDAL logo](https://github.com/liumeng0403/MyDAL/blob/master/MyDAL/Others/MyDAL.png)
 ***
 Mail: liumeng0403@163.com 
 
