@@ -7,8 +7,7 @@ Blog: https://www.cnblogs.com/Meng-NET/
 Nuget: https://www.nuget.org/packages/MyDAL/ 
 
 **目录:**
-
-[MyDAL - 简介&安装&快速使用](https://www.cnblogs.com/Meng-NET/p/9831746.html)
-[MyDAL - .Where() & .And() & .Or() 使用](https://www.cnblogs.com/Meng-NET/p/9978336.html)
+* [MyDAL - 简介&安装&快速使用](https://www.cnblogs.com/Meng-NET/p/9831746.html)
+* [MyDAL - .Where() & .And() & .Or() 使用](https://www.cnblogs.com/Meng-NET/p/9978336.html)
 
 
