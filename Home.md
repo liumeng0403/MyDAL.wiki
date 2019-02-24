@@ -11,7 +11,7 @@ Nuget: https://www.nuget.org/packages/MyDAL/
 * [MyDAL - 组件适用范围说明](https://www.cnblogs.com/Meng-NET/p/10355760.html)
 * [MyDAL - 快速使用](https://www.cnblogs.com/Meng-NET/p/9831746.html)
 * [MyDAL - .Where() & .And() & .Or() 使用](https://www.cnblogs.com/Meng-NET/p/9978336.html)
-* [MyDAL - .FirstOrDefaultAsync() 使用](https://www.cnblogs.com/Meng-NET/p/10113980.html)
+* [MyDAL - .QueryOneAsync() 使用](https://www.cnblogs.com/Meng-NET/p/10113980.html)
 * [MyDAL - .QueryListAsync() 使用](https://www.cnblogs.com/Meng-NET/p/10179385.html)
 * [MyDAL - .IsExistAsync() 使用](https://www.cnblogs.com/Meng-NET/p/10210668.html)
 * [MyDAL - is null && is not null 条件 使用](https://www.cnblogs.com/Meng-NET/p/10296445.html)
