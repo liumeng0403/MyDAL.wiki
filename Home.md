@@ -16,5 +16,6 @@ Nuget: https://www.nuget.org/packages/MyDAL/
 * [MyDAL - .IsExistAsync() 使用](https://www.cnblogs.com/Meng-NET/p/10210668.html)
 * [MyDAL - is null && is not null 条件 使用](https://www.cnblogs.com/Meng-NET/p/10296445.html)
 * [MyDAL - like && not like 条件 使用](https://www.cnblogs.com/Meng-NET/p/10387628.html)
+* [MyDAL - in && not in 条件 使用](https://www.cnblogs.com/Meng-NET/p/10470504.html)
 
 
