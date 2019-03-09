@@ -17,5 +17,6 @@ Nuget: https://www.nuget.org/packages/MyDAL/
 * [MyDAL - is null && is not null 条件 使用](https://www.cnblogs.com/Meng-NET/p/10296445.html)
 * [MyDAL - like && not like 条件 使用](https://www.cnblogs.com/Meng-NET/p/10387628.html)
 * [MyDAL - in && not in 条件 使用](https://www.cnblogs.com/Meng-NET/p/10470504.html)
+* [MyDAL - 引用类型对象 .DeepClone() 深度克隆[深度复制] 工具 使用](https://www.cnblogs.com/Meng-NET/p/10500946.html)
 
 
