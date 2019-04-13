@@ -12,6 +12,7 @@ Nuget: https://www.nuget.org/packages/MyDAL/
 * [MyDAL - 快速使用](https://www.cnblogs.com/Meng-NET/p/9831746.html)
 * [MyDAL - .UpdateAsync() 使用](https://www.cnblogs.com/Meng-NET/p/10691944.html)
 * [MyDAL - .UpdateAsync() 之 .Set() 使用](https://www.cnblogs.com/Meng-NET/p/10697381.html)
+* [MyDAL - .UpdateAsync() 之 .SetSegment 根据条件 动态设置 要更新的字段 使用](https://www.cnblogs.com/Meng-NET/p/10703669.html)
 * [MyDAL - .Where() & .And() & .Or() 使用](https://www.cnblogs.com/Meng-NET/p/9978336.html)
 * [MyDAL - .QueryOneAsync() 使用](https://www.cnblogs.com/Meng-NET/p/10113980.html)
 * [MyDAL - .QueryListAsync() 使用](https://www.cnblogs.com/Meng-NET/p/10179385.html)
