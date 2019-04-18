@@ -17,6 +17,7 @@ Nuget: https://www.nuget.org/packages/MyDAL/
 * [MyDAL - .QueryListAsync() 使用](https://www.cnblogs.com/Meng-NET/p/10179385.html)
 * [MyDAL - .IsExistAsync() 使用](https://www.cnblogs.com/Meng-NET/p/10210668.html)
 * [MyDAL - .Where() & .And() & .Or() 使用](https://www.cnblogs.com/Meng-NET/p/9978336.html)
+* [MyDAL - .Where() 之 .WhereSegment 根据条件 动态设置 Select查询条件 使用](https://www.cnblogs.com/Meng-NET/p/10733275.html)
 * [MyDAL - is null && is not null 条件 使用](https://www.cnblogs.com/Meng-NET/p/10296445.html)
 * [MyDAL - like && not like 条件 使用](https://www.cnblogs.com/Meng-NET/p/10387628.html)
 * [MyDAL - in && not in 条件 使用](https://www.cnblogs.com/Meng-NET/p/10470504.html)
