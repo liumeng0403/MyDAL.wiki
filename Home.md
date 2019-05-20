@@ -10,6 +10,7 @@ Nuget: https://www.nuget.org/packages/MyDAL/
 * [目录索引](https://www.cnblogs.com/Meng-NET/p/8963476.html)
 * [MyDAL - 组件适用范围说明](https://www.cnblogs.com/Meng-NET/p/10355760.html)
 * [MyDAL - 快速使用](https://www.cnblogs.com/Meng-NET/p/9831746.html)
+* [MyDAL - .OpenDebug() 与 Visual Studio 输出窗口 使用](https://www.cnblogs.com/Meng-NET/p/10895268.html)
 * [MyDAL - .UpdateAsync() 使用](https://www.cnblogs.com/Meng-NET/p/10691944.html)
 * [MyDAL - .UpdateAsync() 之 .Set() 使用](https://www.cnblogs.com/Meng-NET/p/10697381.html)
 * [MyDAL - .UpdateAsync() 之 .SetSegment 根据条件 动态设置 要更新的字段 使用](https://www.cnblogs.com/Meng-NET/p/10703669.html)
